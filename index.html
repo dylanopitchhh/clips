@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clips de la semaine</title>
+<style>
+  body { margin: 0; font-family: system-ui, sans-serif; background: #111; color: #eee; }
+  h1 { font-size: 20px; text-align: center; margin: 16px 0 4px; }
+  p.info { text-align: center; color: #999; font-size: 13px; margin: 0 0 12px; }
+  .carte { max-width: 420px; margin: 0 auto 28px; padding: 0 10px; }
+  .date { font-weight: 700; color: #ffd23f; font-size: 15px; }
+  .titre { font-size: 17px; font-weight: 700; margin: 4px 0 8px; }
+  video { width: 100%; aspect-ratio: 9/16; background: #000; border-radius: 10px; }
+  .texte { white-space: pre-wrap; background: #1d1d1d; padding: 8px 10px; border-radius: 8px; font-size: 14px; margin-top: 8px; }
+  .meta { color: #999; font-size: 13px; margin-top: 6px; }
+  .vide { text-align: center; color: #999; margin-top: 40px; }
+</style>
+</head>
+<body>
+<h1>🎬 Clips de la semaine</h1>
+<p class="info">Touche une vidéo pour la lancer</p>
+<div id="liste"><p class="vide">Chargement…</p></div>
+<script>
+fetch("videos/file.json?" + Date.now()).then(r => r.json()).then(vs => {
+  const l = document.getElementById("liste");
+  l.innerHTML = "";
+  if (!vs.length) { l.innerHTML = '<p class="vide">Aucune vidéo pour l’instant.</p>'; return; }
+  for (const v of vs) {
+    const c = document.createElement("div"); c.className = "carte";
+    const add = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; c.appendChild(e); return e; };
+    add("div", "date", "📅 " + (v.publication || ""));
+    add("div", "titre", v.titre || v.fichier);
+    const vid = add("video"); vid.src = "videos/" + v.fichier; vid.controls = true; vid.preload = "metadata"; vid.playsInline = true;
+    add("div", "texte", v.texte_tiktok || "");
+    add("div", "meta", "Streamer : " + (v.streamer || "?") + " · Clip du " + (v.date_clip || "?"));
+    l.appendChild(c);
+  }
+}).catch(() => { document.getElementById("liste").innerHTML = '<p class="vide">Impossible de charger la liste.</p>'; });
+</script>
+</body>
+</html>
