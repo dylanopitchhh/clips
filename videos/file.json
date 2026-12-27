@@ -101,8 +101,8 @@
     "duree": 18.0
   },
   {
-    "fichier": "2026-12-30-noto-rails-v3.mp4",
-    "url": "https://dylanopitchhh.github.io/clips/videos/2026-12-30-noto-rails-v3.mp4",
+    "fichier": "2026-12-30-noto-rails-v4.mp4",
+    "url": "https://dylanopitchhh.github.io/clips/videos/2026-12-30-noto-rails-v4.mp4",
     "titre": "LA VOITURE FINIT SUR LES RAILS 💀",
     "streamer": "noto_off",
     "description": "Ils voulaient sauter… la voiture de police finit sur les rails 😭",
@@ -118,8 +118,8 @@
     "duree": 15.6
   },
   {
-    "fichier": "2027-01-01-nikos-roues.mp4",
-    "url": "https://dylanopitchhh.github.io/clips/videos/2027-01-01-nikos-roues.mp4",
+    "fichier": "2027-01-01-nikos-roues-v3.mp4",
+    "url": "https://dylanopitchhh.github.io/clips/videos/2027-01-01-nikos-roues-v3.mp4",
     "titre": "IL RETOMBE SUR SES ROUES 😂",
     "streamer": "nikos",
     "description": "Il fait un tonneau et repart comme si de rien n'était 😂",
@@ -130,11 +130,13 @@
     "tiktok": "@toujoursnikos",
     "clip_twitch": "https://www.twitch.tv/nikos/clip/CrepuscularElatedLocustPicoMause-2vQ-nMfUMLCcgmHq",
     "vues_twitch": 229,
-    "moment_fort": "3,5 s (la voiture se retourne)"
+    "moment_fort": "3,5 s (la voiture se retourne)",
+    "ancienne_version": "2027-01-01-nikos-roues.mp4",
+    "duree": 14.0
   },
   {
-    "fichier": "2027-01-02-tatiana-escaliers.mp4",
-    "url": "https://dylanopitchhh.github.io/clips/videos/2027-01-02-tatiana-escaliers.mp4",
+    "fichier": "2027-01-02-tatiana-escaliers-v3.mp4",
+    "url": "https://dylanopitchhh.github.io/clips/videos/2027-01-02-tatiana-escaliers-v3.mp4",
     "titre": "ELLE RATE LES ESCALIERS 😭",
     "streamer": "tatiana_tv",
     "description": "Elle voulait descendre vite… beaucoup trop vite 😭",
@@ -145,11 +147,13 @@
     "tiktok": "@tatiana_tv_",
     "clip_twitch": "https://www.twitch.tv/tatiana_tv/clip/WildPoliteBisonVoHiYo-IRu4I_mpR2sleysj",
     "vues_twitch": 1403,
-    "moment_fort": "2,5 s puis 4,5 s (deux chutes dans l'escalier)"
+    "moment_fort": "2,5 s puis 4,5 s (deux chutes dans l'escalier)",
+    "ancienne_version": "2027-01-02-tatiana-escaliers.mp4",
+    "duree": 16.9
   },
   {
-    "fichier": "2027-01-03-mehdoche-nego.mp4",
-    "url": "https://dylanopitchhh.github.io/clips/videos/2027-01-03-mehdoche-nego.mp4",
+    "fichier": "2027-01-03-mehdoche-nego-v3.mp4",
+    "url": "https://dylanopitchhh.github.io/clips/videos/2027-01-03-mehdoche-nego-v3.mp4",
     "titre": "LA NÉGO TOURNE MAL 💀",
     "streamer": "mehdoche",
     "description": "Il négociait tranquille… et prend une balle dans la jambe 😭",
@@ -160,6 +164,8 @@
     "tiktok": "@mehdoche__",
     "clip_twitch": "https://www.twitch.tv/mehdoche/clip/LuckyCuriousNostrilRaccAttack-z74vwbrpK2kLnEuU",
     "vues_twitch": 819,
-    "moment_fort": "4,5 s (il se fait tirer dessus)"
+    "moment_fort": "4,5 s (il se fait tirer dessus)",
+    "ancienne_version": "2027-01-03-mehdoche-nego.mp4",
+    "duree": 15.0
   }
 ]
