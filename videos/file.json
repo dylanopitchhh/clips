@@ -10,11 +10,10 @@
     "date_clip": "21/12/2026 à 20h01",
     "publication": "Dimanche 27/12/2026 18h00",
     "tiktok": "@snak0u",
-    "couverture": "2026-12-27-mastersnakou-saut-couverture.jpg",
-    "couverture_url": "https://dylanopitchhh.github.io/clips/videos/2026-12-27-mastersnakou-saut-couverture.jpg",
     "ancienne_version": "2026-12-27-mastersnakou-saut-v2.mp4",
     "duree": 17.0,
-    "version_sans_signature": "2026-12-27-mastersnakou-saut-v3b.mp4"
+    "version_sans_signature": "2026-12-27-mastersnakou-saut-v3b.mp4",
+    "miniature": "miniatures/2026-12-27-mastersnakou-saut-sig3.jpg"
   },
   {
     "fichier": "2026-12-28-tatiana-toit-final2.mp4",
@@ -27,65 +26,10 @@
     "date_clip": "16/12/2026 à 23h08",
     "publication": "Lundi 28/12/2026 18h00",
     "tiktok": "@tatiana_tv_",
-    "couverture": "2026-12-28-tatiana-toit-couverture.jpg",
-    "couverture_url": "https://dylanopitchhh.github.io/clips/videos/2026-12-28-tatiana-toit-couverture.jpg",
     "ancienne_version": "2026-12-28-tatiana-toit.mp4",
     "duree": 13.5,
-    "version_sans_signature": "2026-12-28-tatiana-toit-v4.mp4"
-  },
-  {
-    "fichier": "robrun-nisqyy-encercle-v2.mp4",
-    "url": "https://dylanopitchhh.github.io/clips/videos/robrun-nisqyy-encercle-v2.mp4",
-    "titre": "ENCERCLÉ DE PARTOUT 😭",
-    "streamer": "nisqyy",
-    "description": "Il pensait pouvoir s'échapper 😭",
-    "hashtags": "#robrun #robrunfr #gaming #twitchfr #fail",
-    "texte_tiktok": "Il pensait pouvoir s'échapper 😭\n\nAbonne-toi pour plus de vidéos 👀\n.\n.\n.\n.\n18/12/2026\n#robrun #robrunfr #gaming #twitchfr #fail",
-    "date_clip": "18/12/2026 à 22h09",
-    "publication": "Pas programmée (vidéo bonus ROB RUN)",
-    "tiktok": ""
-  },
-  {
-    "fichier": "robrun-wakzlol-decolle.mp4",
-    "url": "https://dylanopitchhh.github.io/clips/videos/robrun-wakzlol-decolle.mp4",
-    "titre": "IL LE FAIT DÉCOLLER 💀",
-    "streamer": "wakzlol",
-    "description": "Le PIT parfait, la voiture s'envole 💀",
-    "hashtags": "#robrun #robrunfr #gaming #twitchfr #voiture",
-    "texte_tiktok": "Le PIT parfait, la voiture s'envole 💀\n\nAbonne-toi pour plus de vidéos 👀\n.\n.\n.\n.\n15/12/2026\n#robrun #robrunfr #gaming #twitchfr #voiture",
-    "date_clip": "15/12/2026 à 20h22",
-    "publication": "Pas programmée (vidéo bonus ROB RUN)",
-    "tiktok": "",
-    "clip_twitch": "https://www.twitch.tv/wakzlol/clip/VastTiredPieMingLee-sWoffJO212DawZ6f",
-    "vues_twitch": 1921
-  },
-  {
-    "fichier": "robrun-mickalow-racket.mp4",
-    "url": "https://dylanopitchhh.github.io/clips/videos/robrun-mickalow-racket.mp4",
-    "titre": "RACKETTÉ PAR UN GAMIN 😭",
-    "streamer": "mickalow",
-    "description": "Racketté par un gamin de 5 ans 😭",
-    "hashtags": "#robrun #robrunfr #gaming #twitchfr #drole",
-    "texte_tiktok": "Racketté par un gamin de 5 ans 😭\n\nAbonne-toi pour plus de vidéos 👀\n.\n.\n.\n.\n16/12/2026\n#robrun #robrunfr #gaming #twitchfr #drole",
-    "date_clip": "16/12/2026 à 16h45",
-    "publication": "Pas programmée (vidéo bonus ROB RUN)",
-    "tiktok": "",
-    "clip_twitch": "https://www.twitch.tv/mickalow/clip/ConsiderateObliviousPterodactylSquadGoals-_ng5F07rr2PYRSQS",
-    "vues_twitch": 89
-  },
-  {
-    "fichier": "robrun-wakzlol-bug.mp4",
-    "url": "https://dylanopitchhh.github.io/clips/videos/robrun-wakzlol-bug.mp4",
-    "titre": "TÉLÉPORTÉ PAR UN BUG 😂",
-    "streamer": "wakzlol",
-    "description": "Il gare sa voiture et se retrouve dans la base ennemie 😂",
-    "hashtags": "#robrun #robrunfr #gaming #twitchfr #drole",
-    "texte_tiktok": "Il gare sa voiture et se retrouve dans la base ennemie 😂\n\nAbonne-toi pour plus de vidéos 👀\n.\n.\n.\n.\n14/12/2026\n#robrun #robrunfr #gaming #twitchfr #drole",
-    "date_clip": "14/12/2026 à 20h37",
-    "publication": "Pas programmée (vidéo bonus ROB RUN)",
-    "tiktok": "",
-    "clip_twitch": "https://www.twitch.tv/wakzlol/clip/SmokyBigPoultryNinjaGrumpy-GLOxBEq67B7-YqmG",
-    "vues_twitch": 46
+    "version_sans_signature": "2026-12-28-tatiana-toit-v4.mp4",
+    "miniature": "miniatures/2026-12-28-tatiana-toit-final2.jpg"
   },
   {
     "fichier": "2026-12-29-noto-idater-duo-final.mp4",
@@ -101,25 +45,8 @@
     "clip_twitch": "https://www.twitch.tv/noto_off/clip/NimbleRudePorcupineVoteYea-jxvXl2aA6_Gyac26 + https://www.twitch.tv/idater/clip/PeacefulManlyGazelleRuleFive-QwX5lh56zdY0nKIu",
     "moment_fort": "0-7 s POV noto (entrée dans la salle) → 7 s POV idater (sans titre) → 10,5 s idater plein écran (il le chambre)",
     "duree": 18.0,
-    "version_sans_signature": "exemple-duo-v4.mp4"
-  },
-  {
-    "fichier": "2027-01-01-noto-rails-final3.mp4",
-    "url": "https://dylanopitchhh.github.io/clips/videos/2027-01-01-noto-rails-final3.mp4",
-    "titre": "La voiture de police sur les rails, jsuis mort 🤣🤣",
-    "streamer": "noto_off",
-    "description": "Ils voulaient sauter… la voiture de police finit sur les rails 😭",
-    "hashtags": "#gtarp #gtarpfr #gta5 #twitchfr #voiture",
-    "texte_tiktok": "Ils voulaient sauter… la voiture de police finit sur les rails 😭\n\nAbonne-toi pour plus de vidéos 👀\n.\n.\n.\n.\n24/12/2026\n@noto_off #gtarp #gtarpfr #gta5 #twitchfr #voiture",
-    "date_clip": "24/12/2026 à 03h14",
-    "publication": "Vendredi 01/01/2027 18h00",
-    "tiktok": "@noto_off",
-    "clip_twitch": "https://www.twitch.tv/noto_off/clip/BigNurturingJaguarPunchTrees-XDl_WUkpr6NV4Ps6",
-    "vues_twitch": 153,
-    "moment_fort": "1 s (chute du pont) → 2-5 s (tonneaux)",
-    "ancienne_version": "2026-12-30-noto-rails.mp4",
-    "duree": 15.6,
-    "version_sans_signature": "2026-12-30-noto-rails-v4.mp4"
+    "version_sans_signature": "exemple-duo-v4.mp4",
+    "miniature": "miniatures/2026-12-29-noto-idater-duo-final.jpg"
   },
   {
     "fichier": "2026-12-30-nikos-roues-final.mp4",
@@ -137,7 +64,27 @@
     "moment_fort": "3,5 s (la voiture se retourne)",
     "ancienne_version": "2027-01-01-nikos-roues.mp4",
     "duree": 9.5,
-    "version_sans_signature": "2027-01-01-nikos-roues-v3.mp4"
+    "version_sans_signature": "2027-01-01-nikos-roues-v3.mp4",
+    "miniature": "miniatures/2026-12-30-nikos-roues-final.jpg"
+  },
+  {
+    "fichier": "2027-01-01-noto-rails-final3.mp4",
+    "url": "https://dylanopitchhh.github.io/clips/videos/2027-01-01-noto-rails-final3.mp4",
+    "titre": "La voiture de police sur les rails, jsuis mort 🤣🤣",
+    "streamer": "noto_off",
+    "description": "Ils voulaient sauter… la voiture de police finit sur les rails 😭",
+    "hashtags": "#gtarp #gtarpfr #gta5 #twitchfr #voiture",
+    "texte_tiktok": "Ils voulaient sauter… la voiture de police finit sur les rails 😭\n\nAbonne-toi pour plus de vidéos 👀\n.\n.\n.\n.\n24/12/2026\n@noto_off #gtarp #gtarpfr #gta5 #twitchfr #voiture",
+    "date_clip": "24/12/2026 à 03h14",
+    "publication": "Vendredi 01/01/2027 18h00",
+    "tiktok": "@noto_off",
+    "clip_twitch": "https://www.twitch.tv/noto_off/clip/BigNurturingJaguarPunchTrees-XDl_WUkpr6NV4Ps6",
+    "vues_twitch": 153,
+    "moment_fort": "1 s (chute du pont) → 2-5 s (tonneaux)",
+    "ancienne_version": "2026-12-30-noto-rails.mp4",
+    "duree": 15.6,
+    "version_sans_signature": "2026-12-30-noto-rails-v4.mp4",
+    "miniature": "miniatures/2027-01-01-noto-rails-final3.jpg"
   },
   {
     "fichier": "2027-01-02-tatiana-escaliers-final2.mp4",
@@ -155,7 +102,8 @@
     "moment_fort": "2,5 s puis 4,5 s (deux chutes dans l'escalier)",
     "ancienne_version": "2027-01-02-tatiana-escaliers.mp4",
     "duree": 16.9,
-    "version_sans_signature": "2027-01-02-tatiana-escaliers-v3.mp4"
+    "version_sans_signature": "2027-01-02-tatiana-escaliers-v3.mp4",
+    "miniature": "miniatures/2027-01-02-tatiana-escaliers-final2.jpg"
   },
   {
     "fichier": "2027-01-03-mehdoche-twincy-duo-final.mp4",
@@ -173,6 +121,7 @@
     "moment_fort": "4,5 s (il se fait tirer dessus)",
     "ancienne_version": "2027-01-03-mehdoche-nego.mp4",
     "duree": 17.8,
-    "version_sans_signature": "2027-01-03-mehdoche-nego-v3.mp4"
+    "version_sans_signature": "2027-01-03-mehdoche-nego-v3.mp4",
+    "miniature": "miniatures/2027-01-03-mehdoche-twincy-duo-final.jpg"
   }
 ]

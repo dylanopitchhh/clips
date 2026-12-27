@@ -31,13 +31,9 @@ fetch("videos/file.json?" + Date.now()).then(r => r.json()).then(vs => {
     const add = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; c.appendChild(e); return e; };
     add("div", "date", "📅 " + (v.publication || ""));
     add("div", "titre", v.titre || v.fichier);
-    if (v.couverture) {
-      add("div", "meta", "Couverture (à choisir dans Metricool) :");
-      const a = add("a"); a.href = "videos/" + v.couverture; a.target = "_blank";
-      const im = document.createElement("img"); im.src = "videos/" + v.couverture; im.alt = "Couverture";
-      im.style.cssText = "width:45%;border-radius:8px;display:block;margin:4px 0 8px"; a.appendChild(im);
-    }
+    // seulement la vidéo : sa couverture finale (1re image) sert de miniature avant lecture
     const vid = add("video"); vid.src = "videos/" + v.fichier; vid.controls = true; vid.preload = "metadata"; vid.playsInline = true;
+    if (v.miniature) vid.poster = "videos/" + v.miniature;
     add("div", "texte", v.texte_tiktok || "");
     add("div", "meta", "Streamer : " + (v.streamer || "?") + " · Clip du " + (v.date_clip || "?"));
     l.appendChild(c);
